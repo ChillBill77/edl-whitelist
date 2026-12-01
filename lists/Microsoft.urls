@@ -83,7 +83,6 @@ security.microsoft.com
 *.o365weve.com
 amp.azure.net
 appsforoffice.microsoft.com
-auth.gfx.ms
 c1.microsoft.com
 dgps.support.microsoft.com
 docs.microsoft.com
@@ -133,7 +132,6 @@ c.live.com
 partnerservices.getmicrosoftkey.com
 signup.live.com
 account.live.com
-auth.gfx.ms
 login.live.com
 *.yammer.com
 *.yammerusercontent.com
